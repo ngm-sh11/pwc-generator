@@ -121,6 +121,7 @@ body {
     left: 50%;
     transform: translate(-50%, -50%);
     font-family: "IBM Plex Mono";
+    font-weight: 700;
     font-size: 20px;
 }
 
